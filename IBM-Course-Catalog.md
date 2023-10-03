@@ -187,7 +187,7 @@ td
 
 
 
-Column1 | Course Name | Price per delegate | Delivery | Description
+Catagory#  | Course Name | Price per delegate (EUR) | Delivery | Description
 -- | -- | -- | -- | --
 IBM SPSS | Advanced   Machine Learning Models Using IBM SPSS Modeler (V18.2) | 670 | ILT | This   course presents advanced models available in IBM SPSS Modeler. The   participant is first introduced to a technique named PCA/Factor, to reduce   the number of fields to a number of core factors, referred to as components   or factors. The next topics focus on supervised models, including Support   Vector Machines, Random Trees, and XGBoost. Methods are reviewed on how to   analyze text data, combine individual models into a single model, and how to   enhance the power of IBM SPSS Modeler by adding external models, developed in   Python or R, to the Modeling palette.
 IBM SPSS | IBM SPSS Modeler Foundations (V18.2) | 1330 | ILT | This course provides the foundations of   using IBM SPSS Modeler and introduces the participant to data science. The   principles and practice of data science are illustrated using the CRISP-DM   methodology. The course provides training in the basics of how to import,   explore, and prepare data with IBM SPSS Modeler v18.2, and introduces the   student to modeling.
