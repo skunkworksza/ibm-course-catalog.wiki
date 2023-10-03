@@ -30,15 +30,14 @@ Welcome to the detailed IBM Course Catalog by Skunkworks (Pty) Ltd. Use this cat
 
 ## Contact Information
 
-📍 Johannesburg, South Africa  
-📞 +27 (12) 883 3663  
-📧 [raydo@skunkworks.africa](mailto:raydo@skunkworks.africa)
+📍 Johannesburg, South Africa   
+📧 [training@skunkworks.africa](mailto:training@skunkworks.africa)
 
 ## Connect With Us
 
 - [Official Website](https://www.skunkworks.africa)
-- [LinkedIn](https://www.linkedin.com/company/skunkworks-pty-ltd/)
-- [Facebook](https://www.facebook.com/SkunkworksPtyLtd)
-- [Twitter](https://twitter.com/SkunkworksPty)
+- [LinkedIn](https://www.linkedin.com/company/skunkworksza/)
+- [Facebook](https://www.facebook.com/Skunkworksza)
+- [Twitter](https://twitter.com/Skunkworksza)
 
 Thank you for visiting our IBM Course Catalog Wiki! Feel free to contact us for more information or to enroll in a course.
