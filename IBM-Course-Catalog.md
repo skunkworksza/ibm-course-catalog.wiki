@@ -1,3 +1,14 @@
+| Category      | Course Name     | Price per delegate (EUR) | Delivery | Description |
+|---------------|-----------------|--------------------------|----------|-------------|
+| IBM SPSS      | [Advanced Machine Learning Models Using IBM SPSS Modeler (V18.2)](IBM-SPSS-Modeler-V18.2-Course-Page) | 670  | ILT | This course presents advanced models in IBM SPSS Modeler. The course covers PCA/Factor for data reduction, and various supervised models like SVM, Random Trees, and XGBoost. The course also touches upon text analytics and how to combine models. |
+| IBM SPSS      | [IBM SPSS Modeler Foundations (V18.2)](IBM-SPSS-Modeler-Foundations-V18.2-Course-Page) | 1330 | ILT | This foundational course uses the CRISP-DM methodology to introduce participants to the basics of IBM SPSS Modeler v18.2. The course covers how to import, explore, and prepare data. |
+| IBM SPSS      | [Introduction to Machine Learning Models Using IBM SPSS Modeler (V18.2)](Introduction-to-Machine-Learning-Models-Using-IBM-SPSS-Modeler-V18.2-Course-Page) | 1330 | ILT | This course introduces supervised and unsupervised models including predictive analytics like customer churn prediction, property value prediction, and customer segmentation. |
+| IBM SPSS      | [Advanced Statistical Analysis Using IBM SPSS Statistics (V26)](Advanced-Statistical-Analysis-Using-IBM-SPSS-Statistics-V26-Course-Page) | 1330 | ILT | The course reviews advanced statistical methods for applications, including various techniques for prediction and clustering of variables. |
+| Data Reporting| [Statistical Analysis Using IBM SPSS Statistics (V26)](Statistical-Analysis-Using-IBM-SPSS-Statistics-V26-Course-Page) | 1330 | ILT | This course introduces statistical components using IBM SPSS Statistics, covering a wide range of techniques for data exploration, relationship testing, and summarization. |
+| IBM SPSS      | [IBM SPSS Statistics Essentials (V25)](IBM-SPSS-Statistics-Essentials-V25-Course-Page) | 1330 | ILT | This course goes through the fundamentals of IBM SPSS Statistics, from reading and defining data to data analysis and result presentation. |
+| Data Reporting| [IBM SPSS Statistics Essentials (V26)](IBM-SPSS-Statistics-Essentials-V26-Course-Page) | 1330 | ILT | Similar to the V25 course but uses IBM SPSS Statistics Base and an add-on module, IBM SPSS Custom Tables. |
+
+##########
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
