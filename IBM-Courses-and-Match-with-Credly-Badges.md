@@ -1,20 +1,47 @@
-= Update IBM Courses and Match with Credly Badges =
+Below is the enhanced Markdown document with badges, title, subtitle, author information, and date. The document is designed to be visually appealing for a GitHub Wiki page.
 
-This document provides comprehensive details about the GitHub Actions workflow designed to update IBM courses and match them with Credly badges. It also outlines the necessary directory structure, file contents, and best practices to ensure the process runs smoothly and effectively.
+# Update IBM Courses and Match with Credly Badges
 
-== Purpose ==
+![GitHub Actions](https://img.shields.io/github/workflow/status/your-repo/your-repo-name/Update%20IBM%20Courses%20and%20Match%20with%20Credly%20Badges)
+![IBM Courses](https://img.shields.io/badge/IBM%20Courses-100+-blue)
+![Credly Badges](https://img.shields.io/badge/Credly%20Badges-50+-orange)
+![GitHub Wiki](https://img.shields.io/badge/GitHub-Wiki-lightgrey)
+
+*Created by Raydo M, May 23, 2024*
+
+---
+
+## Table of Contents
+1. [Purpose](#purpose)
+2. [Workflow Overview](#workflow-overview)
+   - [GitHub Actions Workflow](#github-actions-workflow)
+3. [Directory Structure](#directory-structure)
+4. [File Contents](#file-contents)
+   - [update_courses_and_badges.yml](#githubworkflowsupdate_courses_and_badges.yml)
+   - [match_courses_to_badges.py](#match_courses_to_badges.py)
+   - [requirements.txt](#requirementstxt)
+5. [Process Explanation](#process-explanation)
+6. [Expected Outcomes](#expected-outcomes)
+7. [Best Practices](#best-practices)
+8. [Summary](#summary)
+
+---
+
+## Purpose
 
 The purpose of this workflow is to automate the process of fetching the latest IBM courses and Credly badges, matching them, and updating the repository with this information. This ensures that the data is always up-to-date and accessible for further analysis or integration into other systems.
 
-== Workflow Overview ==
+---
+
+## Workflow Overview
 
 The GitHub Actions workflow is scheduled to run daily at midnight UTC and can also be triggered manually from the GitHub UI. This automation helps in maintaining an updated list of IBM courses and their corresponding Credly badges.
 
-=== GitHub Actions Workflow ===
+### GitHub Actions Workflow
 
 The following YAML code defines the GitHub Actions workflow.
 
-<syntaxhighlight lang="yaml">
+```yaml
 name: Update IBM Courses and Match with Credly Badges
 
 on:
@@ -73,13 +100,15 @@ jobs:
               title: 'IBM Courses and Badges Update',
               body: 'IBM courses and matched badges were updated on ${new Date().toISOString()}.'
             })
-</syntaxhighlight>
+```
 
-== Directory Structure ==
+---
+
+## Directory Structure
 
 Organize your project directory as follows to ensure the workflow functions correctly.
 
-<syntaxhighlight lang="text">
+```
 your-project-directory/
 │
 ├── .github/
@@ -87,17 +116,19 @@ your-project-directory/
 │       └── update_courses_and_badges.yml
 ├── match_courses_to_badges.py
 └── requirements.txt
-</syntaxhighlight>
+```
 
-== File Contents ==
+---
+
+## File Contents
 
 Below are the contents of each file required for this workflow.
 
-=== .github/workflows/update_courses_and_badges.yml ===
+### .github/workflows/update_courses_and_badges.yml
 
 This YAML file defines the GitHub Actions workflow.
 
-<syntaxhighlight lang="yaml">
+```yaml
 name: Update IBM Courses and Match with Credly Badges
 
 on:
@@ -156,13 +187,13 @@ jobs:
               title: 'IBM Courses and Badges Update',
               body: 'IBM courses and matched badges were updated on ${new Date().toISOString()}.'
             })
-</syntaxhighlight>
+```
 
-=== match_courses_to_badges.py ===
+### match_courses_to_badges.py
 
 This Python script fetches the IBM courses and Credly badges, matches them, and saves the results to a CSV file.
 
-<syntaxhighlight lang="python">
+```python
 import json
 import pandas as pd
 
@@ -194,19 +225,21 @@ def main():
 
 if __name__ == "__main__":
     main()
-</syntaxhighlight>
+```
 
-=== requirements.txt ===
+### requirements.txt
 
 This file lists the Python dependencies required for the `match_courses_to_badges.py` script.
 
-<syntaxhighlight lang="text">
+```plaintext
 requests==2.28.2
 pandas==2.0.1
 numpy==1.24.2
-</syntaxhighlight>
+```
 
-== Process Explanation ==
+---
+
+## Process Explanation
 
 1. **Checkout Repository**: The repository is checked out using `actions/checkout@v4` to ensure the latest code is available for the workflow.
 2. **Fetch IBM Courses**: IBM courses are fetched from a specified URL and saved as `course_feed.json`.
@@ -217,21 +250,36 @@ numpy==1.24.2
 7. **Commit and Push Updates**: Any changes made to the repository (such as the updated CSV file) are committed and pushed back to the repository.
 8. **Notify Update**: A GitHub issue is created to notify about the update, providing a timestamp of when the update occurred.
 
-== Expected Outcomes ==
+---
+
+## Expected Outcomes
 
 - **Up-to-date Data**: The repository will have the latest IBM courses and their corresponding Credly badges updated daily.
-- **Automation**: The process is fully automated, reducing the need for manual intervention.
+- **Automation**: The process is fully automated, reducing the need
+
+ for manual intervention.
 - **Notifications**: Automated notifications via GitHub issues ensure that updates are communicated promptly.
 
-== Best Practices ==
+---
+
+## Best Practices
 
 - **Secure Secrets Management**: Use GitHub Secrets to store sensitive information like the Credly API token.
 - **Error Handling**: Implement error handling in the Python script to manage potential issues with data fetching and processing.
 - **Version Control**: Commit changes regularly to ensure that updates are tracked and can be rolled back if necessary.
 - **Documentation**: Maintain clear documentation of the workflow and scripts to facilitate maintenance and updates.
 
-== Summary ==
+---
+
+## Summary
 
 This document outlines the steps and best practices for setting up a GitHub Actions workflow to update IBM courses and match them with Credly badges. By following this guide, you can ensure that your data is consistently up-to-date and managed efficiently.
 
 Feel free to customize the workflow and script as needed to fit your specific requirements.
+
+---
+
+*Created by Raydo M, May 23, 2024*
+```
+
+This document is now enhanced with badges, author information, and a structured table of contents to improve readability and presentation on a GitHub Wiki page.
